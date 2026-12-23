@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1280,height=800">
+<title>Puddleduck Grand Prix</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="hud-top">
+  <span id="lap">LAP 1/3</span>
+  <span id="pos">1st</span>
+  <span id="timer">0:00.0</span>
+</div>
+
+<div id="hud-bottom">
+  <div id="slotwrap"><span id="slotlabel">ITEM</span><span id="slot"></span></div>
+  <div id="hint">WASD steer &middot; SHIFT drift &middot; SPACE use &middot; P pause &middot; M mute</div>
+</div>
+
+<div id="overlay">
+  <div id="title">Puddleduck Grand Prix</div>
+  <div id="pitch">Seaside kart racing for 8 rubber-duck drivers. 3 laps, grab the crates, beat the flock.</div>
+  <div id="controls">Arrow keys / WASD drive &middot; Shift or Z drift &middot; Space or X use item &middot; P pause &middot; M mute &middot; R restart</div>
+  <button id="start">Start Race</button>
+</div>
+
+<div id="standings" hidden>
+  <div id="standings-title">Final Standings</div>
+  <ol id="standings-list"></ol>
+  <button id="again">Play Again</button>
+</div>
+
+<div id="hud-corner">
+  <button id="sound">Sound</button>
+  <button id="restart">Restart</button>
+</div>
+
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
